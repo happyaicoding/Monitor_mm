@@ -1,0 +1,11 @@
+# requirements.txt - 專案相依套件
+flask>=2.3.0
+sqlalchemy>=2.0.0
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+twstock>=1.3.0
+shioaji>=1.0.0
+apscheduler>=3.10.0
+python-telegram-bot>=20.0.0
+beautifulsoup4>=4.12.0
